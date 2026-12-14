@@ -1,0 +1,5 @@
+*.exe
+/route_planner
+/tests_run
+/benchmark
+output/
